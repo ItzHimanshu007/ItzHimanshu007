@@ -30,7 +30,7 @@
 
 🎓 **B.Tech** in Artificial Intelligence & Data Science  
 🧠 Focused on **Computer Vision, LLMs, RAG & Agentic AI**  
-🏆 **8× Hackathon Winner** · **Top 10 of 28,000** at India Innovates  
+🏆 **11× Hackathon Winner** · **Top 10 of 28,000** at India Innovates  
 🚀 Building **Neuronest**: AI + VR for mental-health therapy
 
 <br/>
@@ -58,7 +58,7 @@
 
 <div align="center">
 
-**8 podium finishes** &nbsp;·&nbsp; 🥇 × 3 &nbsp;·&nbsp; 🥈 × 3 &nbsp;·&nbsp; 🥉 × 2 &nbsp;·&nbsp; 🏁 Top 10 of 28,000
+**11 podium finishes** &nbsp;·&nbsp; 🥇 × 4 &nbsp;·&nbsp; 🥈 × 3 &nbsp;·&nbsp; 🥉 × 2 &nbsp;·&nbsp; 🏁 Top 10 of 28,000
 
 | &nbsp; | Competition | Organizer | Tier |
 |:---:|:---|:---|:---:|
